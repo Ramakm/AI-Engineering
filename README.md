@@ -10,7 +10,7 @@
 A complete, hands-on guide to becoming an AI Engineer.
 
 This repository is designed to help you learn AI from first principles, build real neural networks, and understand modern LLM systems end-to-end.
-You'll progress through math, PyTorch, deep learning, transformers, RAG, and OCR — with clean, intuitive Jupyter notebooks guiding you at every step.
+You'll progress through math, PyTorch, deep learning, transformers, RAG, OCR, fine-tuning, and MCP — with clean, intuitive Jupyter notebooks guiding you at every step.
 
 Whether you're a beginner or an engineer levelling up, this repo gives you the clarity, structure, and intuition needed to build real AI systems.
 
@@ -227,7 +227,7 @@ Recommended reading to deepen your understanding (not included):
 - `Neural Networks and Deep Learning` by Michael Nielsen
 - `SQL Cookbook` by Anthony Molinaro
 
-For more books in AI/ML, I have created another repo for this [Check Here](https://github.com/Ramakm/AI-ML-Book-References.git). I will be adding lot more in coming days/months. If you are interested to read book, go check this repo out.
+For more books in AI/ML, I have created another repo for this [Check Here](https://github.com/Ramakm/AI-ML-Book-References.git). I will be adding a lot more in the coming days/months. If you are interested in reading books, go check this repo out.
 
 ## Learning Path
 
@@ -256,7 +256,7 @@ Recommended workflow:
    ```
 2. Work through notebooks in order:
    - `1.Math/`
-   - `2.PyTorch/`
+   - `2.Pytorch/`
    - `3.Neural-Network(NN)/`
    - `4.Transformer/`
 
@@ -265,14 +265,17 @@ Recommended workflow:
    - `6.OCR/`
    - `DL/ANN-CNN Prod/`, `DL/RNN-LSTM Prod/`, `DL/RNN-LSTM-GRU/` (each has its own README and requirements)
    - `YoutubeMCP/` (requires Python 3.12+ and `uv`)
-  
-4. Resources
-5. Basic ML Model Implementation (Supervised + Un-supervised + RL)
-   - `1.Linear Regression`
-   - `2.Logistic Regression`
-   - `3.Decision Tree Model`
-   - `4.Naive Bayes Classification`
-  
+
+4. Classical ML in `Basic ML Model Implementation/` (supervised + unsupervised):
+   - Linear & Ridge Regression
+   - Logistic Regression
+   - Decision Tree
+   - Naive Bayes
+   - SVM
+   - Unsupervised learning models
+
+5. Extra resources: `LLM/`, `Fine-Tuning/`, `Brazil-Ecommerce-Data-Analysis/`, `Interview Prep/`, `Books/`
+
 ## Machine Learning Frameworks
 
 | Tool         | Category          | Link                                                                                     |
@@ -307,6 +310,10 @@ Recommended workflow:
 | How RAG Enhances LLMs                 | RAG                    | [https://awesomeneuron.substack.com/p/how-rag-enhances-llms-a-step-by-step](https://awesomeneuron.substack.com/p/how-rag-enhances-llms-a-step-by-step)                                                       |
 | Visual Guide to AI Agents             | AI Agents              | [https://awesomeneuron.substack.com/p/a-visual-guide-to-ai-agents](https://awesomeneuron.substack.com/p/a-visual-guide-to-ai-agents)                                        |
 
+## Contributors
+
+Thanks to everyone who has helped build this repo: [Ramakm](https://github.com/Ramakm) (creator and maintainer), [mosabami](https://github.com/mosabami), [mira687](https://github.com/mira687), [analyticalrohit](https://github.com/analyticalrohit), and [octo-patch](https://github.com/octo-patch). See the full list [here](https://github.com/Ramakm/ai-hands-on/graphs/contributors).
+
 ## Contributing
 
 Contributions are welcome!
@@ -317,7 +324,7 @@ Please ensure:
 - Existing structure & naming conventions are followed
 - PRs are focused, readable, and documented
 - In folders like RAG and OCR, please maintain the cleaned structure part
-- If you want to add something new folders, make it proper structure way.
+- If you add new folders, follow the same clean structure.
 
 ## License
 
